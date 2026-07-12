@@ -24,7 +24,7 @@
     font-family: "SubTitleFont", sans-serif;
 }
 .hero-section > div > h1{
-    font-size: 85px;
+    font-size: 75px;
     font-family: "TitleFont", sans-serif;
 }
 
@@ -51,6 +51,8 @@
     rotate: 10deg
 }
 .btns-div{
+    display: flex;
+    flex-direction: row;
     width: 490px;
     height: fit-content;
     margin-top: 20px;
@@ -72,4 +74,32 @@
 }
 .button:hover{
     transform: scale(102%);
+}
+@media screen and (max-width: 1030px){
+    .hero-section > div > h1{
+        font-size: 65px;
+    }
+}
+@media screen and (max-width: 850px){
+    .hero-section > div > h1{
+        font-size: 55px;
+    }
+}
+@media screen and (max-width: 400px){
+    .hero-section > div > h1{
+        font-size: 40px;
+        margin-left: 15px;
+    }
+    #avatar-img{
+        width: 60px;
+        margin-top: -130px;
+    }
+    .hero-section > h2{
+        font-size: 35px;
+        margin-top: 0px;
+    }
+    .btns-div{
+        flex-direction: column;
+        width: 100%;
+    }
 }
