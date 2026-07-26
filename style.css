@@ -9,31 +9,52 @@
 @font-face {
     font-family: "SubTitleFont";
     src: url("./fonts/Qoodara.ttf");
+}@font-face {
+    font-family: "TextFont";
+    src: url("./fonts/bottix.ttf");
+}
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    cursor: url("./images/icons8-3d-pointer-32\ \(1\).png"), pointer;
 }
 .hero-section{
     display: flex;
     align-items: center;
+    justify-content: center;
     flex-direction: column;
     width: 100%;
     height: 675px;
 }
-.hero-section > span{
-    font-size: 30px;
-    padding: 30px;
-    margin-top: 150px;
-    font-family: "SubTitleFont", sans-serif;
+.box-hero-section{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
 }
-.hero-section > div > h1{
+.box-hero-section > div{
+    display: flex;
+    flex-direction: row;
+}
+.hero-section > .box-hero-section > span{
+    position: absolute;
+    font-size: 30px;
+    margin-top: 50px;
+    font-family: "TextFont", sans-serif;
+    font-style: italic;
+}
+.hero-section > .box-hero-section > div > h1{
     font-size: 75px;
     font-family: "TitleFont", sans-serif;
+    margin-top: 120px;
 }
 
-.hero-section >  h2{
+.hero-section > .box-hero-section >  h2{
     font-size: 45px;
     padding: 30px;
     font-family: "SubTitleFont", sans-serif;
 }
-.hero-section > div{
+.hero-section > .box-hero-section > div{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -61,12 +82,12 @@
     width: 50%;
     height: 55px;
     margin-left: 20px;
-    font-family: "SubTitleFont", sans-serif;
-    font-size: 20px;
+    font-family: "TextFont", sans-serif;
+    font-size: 19px;
     border: 2px solid black;
     border-radius: 100px;
     background-color: aliceblue;
-    cursor: pointer;
+    cursor: url("./images/icons8-3d-pointer-32\ \(1\).png"), pointer;
     box-shadow: 0px 4px 0 black;
 }
 .button:active{
@@ -75,31 +96,38 @@
 .button:hover{
     transform: scale(102%);
 }
-@media screen and (max-width: 1030px){
-    .hero-section > div > h1{
-        font-size: 65px;
-    }
+.section{
+    width: 95%;
+    height: 500px;
+    border: 3px solid black;
+    box-shadow: 8px 3px 0 black;
 }
-@media screen and (max-width: 850px){
-    .hero-section > div > h1{
-        font-size: 55px;
-    }
+.contact-icons-div{
+    width: 50%;
+    height: fit-content;
+    font-size: 50px;
+    margin-top: 30px;
 }
-@media screen and (max-width: 400px){
-    .hero-section > div > h1{
-        font-size: 40px;
-        margin-left: 15px;
-    }
-    #avatar-img{
-        width: 60px;
-        margin-top: -130px;
-    }
-    .hero-section > h2{
-        font-size: 35px;
-        margin-top: 0px;
-    }
-    .btns-div{
-        flex-direction: column;
-        width: 100%;
-    }
+.contact-icons-div > i{
+    margin-left: 15px;
+    cursor: url("./images/icons8-3d-pointer-32\ \(1\).png"), pointer;
+}
+.contact-icons-div > i:hover{
+    transform: scale(102%);
+    transition: 0.7s ease;
+}
+.contact-icons-div > i:nth-child(1):hover{
+    color: blue;
+}
+.contact-icons-div > i:nth-child(2):hover{
+    color: green;
+}
+.contact-icons-div > i:nth-child(3):hover{
+    color: rgb(0, 102, 255);
+}
+.contact-icons-div > i:nth-child(4):hover{
+    color: red;
+}
+.contact-icons-div > i:nth-child(6):hover{
+    color: rgb(98, 0, 255);
 }
