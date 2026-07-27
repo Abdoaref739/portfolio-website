@@ -120,8 +120,8 @@ header > button{
     background-color: aliceblue;
     border-radius: 150px;
     border: 3px solid black;
-    margin-left: 75%;
-    margin-top: 80px;
+    margin-left: 78%;
+    margin-top: 90px;
     rotate: 10deg
 }
 .btns-div{
@@ -254,9 +254,18 @@ header > button{
     background-position: 350px;
 }
 .projects-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
     margin-top: 100px;
     padding-bottom: 20px;
     overflow: hidden;
+}
+.projects-section > h1{
+    font-size: 55px;
+    font-family: "TitleFont", sans-serif;
+    margin-top: 80px;
 }
 ul{
     display: flex;
@@ -265,7 +274,7 @@ ul{
     height: 100%;
     padding: 20px;
     overflow-x: scroll;
-    margin-top: 100px;
+    margin-top: 50px;
 
 }
 ul::-webkit-scrollbar{
@@ -273,9 +282,183 @@ ul::-webkit-scrollbar{
 }
 li{
     list-style-type: none;
-    background-color: red;
     padding: 150px;
     border: 4px solid black;
     box-shadow: 4px 4px 0 black;
     border-radius: 20px;
+}
+.techstack-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 90%;
+    height: fit-content;
+    margin-top: 50px;
+}
+.techstack-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 75%;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.techstack-container > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    box-shadow: 5px 2px 0 black;
+    border-radius: 20px;
+    font-size: 55px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.techstack-section > h1{
+    font-size: 45px;
+    font-family: "TitleFont", sans-serif;
+    margin-top: 50px;
+    text-decoration: dashed;
+}
+.techstack-section > span{
+    font-family: "TextFont", sans-serif;
+    font-size: 30px;
+    margin-top: 50px;
+}
+.techstack-container > div > span{
+    font-family: "TextFont", sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.newsletter-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 80%;
+    height: fit-content;
+    margin-top: 50px;
+}
+.newsletter-section > h1{
+    font-family: "TitleFont", sans-serif;
+    font-size: 50px;
+    margin-top: 10px;
+    width: 70%;
+    text-align: center;
+    margin-top: 100px;
+    line-height: 65px;
+}
+.newsletter-section > button{
+    width: 50%;
+    height: 55px;
+    margin-top: 30px;
+    font-family: "TextFont", sans-serif;
+    font-size: 25px;
+    border: 2px solid black;
+    border-radius: 20px;
+    cursor: url("./images/icons8-3d-pointer-32\ \(1\).png"), pointer;
+    box-shadow: 0px 8px 0 black;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 95%;
+    height: 80px;
+    border: 3px solid black;
+    box-shadow: 5px 3px 0 black;
+    border-radius: 20px;
+    font-family: "TextFont", sans-serif;
+    margin-top: 80px;
+}
+footer span{
+    font-size: 20px;
+}
+@media screen and (max-width: 450px){
+    .hero-section{
+        width: 90%;
+        margin-top: 0px;
+    }
+    header{
+        display: none;
+    }
+    .music-div{
+        margin-top: 200px;
+        margin-left: 220px;
+    }
+    .hero-section > .box-hero-section > div > h1{
+    font-size: 35px; 
+    padding: 0px;
+    margin-left: 15px;
+    width: 100%;
+    }
+    #avatar-img{
+        width: 80px;
+        margin-left: 250px;
+        margin-top: 160px;
+    }
+    #role-typing{
+        font-size: 23px;
+    }
+    .btns-div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: fit-content;
+        margin-right: 20px;
+    }
+    .btns-div > button{
+        width: 90%;
+    }
+    .contact-icons-div{
+        font-size: 35px;
+    }
+    .section{
+        width: 90%;
+    }
+    .abtme-section > h1{
+        font-size: 40px;
+        margin-top: 20px;
+    }
+    .abtme-cards-div{
+        flex-direction: column;
+    }
+    .card{
+        width: 70%;
+        margin-top: 20px;
+    }
+    .projects-section > h1{
+        font-size: 40px;
+    }
+    .techstack-section > h1{
+        font-size: 35px;
+        margin-left: 20px;
+    }
+    .techstack-container > div{
+        width: 40%;
+        height: 120px;
+        font-size: 23px;
+    }
+    .techstack-container > div > i{
+        font-size: 45px;
+    }
+    .techstack-section > span{
+        font-size: 20px;
+    }
+    .newsletter-section > h1{
+        font-size:35px;
+        text-align: left;
+        line-height: 40px;
+    }
+    footer span{
+        font-size: 18px;
+    }
 }
