@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: "TitleFont";
+    src: url("./fonts/SHARPIN.otf");
+}
+@font-face {
+    font-family: "SubTitleFont";
+    src: url("./fonts/Qoodara.ttf");
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: url("./images/icons8-3d-pointer-32\ \(1\).png"), pointer;
+}
+body::selection{
+    background-color: black;
+    color: white;
+}
+.header{
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 5px 3px 0 black;
+    border-radius: 15px;
+}
+.header > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.heading-text{
+    font-size: 35px;
+    font-family: "TitleFont", sans-serif;
+}
+.arefson-img{
+    width: 200px;
+    height: auto;
+    margin-left: 30px;
+    border: 3px solid black;
+    box-shadow: 4px 3px 0 black;
+    border-radius: 10px;
+}
+.sub-heading-text{
+    font-size: 48px;
+    font-family: "TitleFont", sans-serif;
+    margin-top: 20px;
+}
+.back-icon-div{
+    margin-right: 30px;
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 4px 3px 0 black;
+    border-radius: 50px;
+    font-size: 25px;
+    font-family: "TitleFont", sans-serif;
+    cursor: url("./images/icons8-hand-cursor-30\ \(2\).png"), pointer;
+}

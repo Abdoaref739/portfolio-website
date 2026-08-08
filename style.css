@@ -54,6 +54,7 @@ body::selection{
     margin-right: 10px;
     z-index: 10000;
     background-color: white;
+    margin-top: 10px;
 }
 header > button{
     width: 18%;
@@ -379,8 +380,15 @@ li{
     font-size: 30px;
     margin-top: 30px;
 }
-.projects-card-blur > button{
-    width: 200px;
+.projects-card-blur > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 250px;
+}
+.projects-card-blur > div > button{
+    width: 50%;
     height: 50px;
     font-size: 20px;
     font-family: "TextFont", sans-serif;
@@ -392,6 +400,8 @@ li{
     background-color: transparent;
     border-radius: 10px;
     margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
     cursor: url("./images/icons8-3d-pointer-32\ \(1\).png"), pointer;
 }
 li:nth-child(1){
@@ -464,7 +474,31 @@ li:nth-child(1){
     font-size: 20px;
     margin-top: 10px;
 }
-
+.awards-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+.awards-section > h1{
+    font-family: "TitleFont", sans-serif;
+    font-size: 55px;
+    margin-top: 50px;
+}
+.awards-section > span{
+    font-family: "TextFont", sans-serif;
+    font-size: 20px;
+    margin-top: 15px;
+}
+.certificate-div{
+    width: fit-content;
+    height: fit-content;
+    border: 3px solid black;
+    box-shadow: 5px 3px 0 black;
+    margin-top: 20px;
+}
 .gallery-section{
     display: flex;
     justify-content: center;
@@ -481,8 +515,6 @@ li:nth-child(1){
     font-size: 20px;
     font-family: "TextFont", sans-serif;
     margin-top: 10px;
-    font-style: italic;
-    font-weight: 800;
 }
 .gallery-section > div{
     display: flex;
