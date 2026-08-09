@@ -9,6 +9,9 @@
 @font-face {
     font-family: "SubTitleFont";
     src: url("./fonts/Qoodara.ttf");
+}@font-face {
+    font-family: "TextFont";
+    src: url("./fonts/bottix.ttf");
 }
 body{
     display: flex;
@@ -33,6 +36,7 @@ body::selection{
     border: 3px solid black;
     box-shadow: 5px 3px 0 black;
     border-radius: 15px;
+    padding-bottom: 20px;
 }
 .header > div{
     display: flex;
@@ -53,9 +57,9 @@ body::selection{
     border-radius: 10px;
 }
 .sub-heading-text{
-    font-size: 48px;
+    font-size: 44px;
     font-family: "TitleFont", sans-serif;
-    margin-top: 20px;
+    margin-top: 30px;
 }
 .back-icon-div{
     margin-right: 30px;
@@ -66,4 +70,93 @@ body::selection{
     font-size: 25px;
     font-family: "TitleFont", sans-serif;
     cursor: url("./images/icons8-hand-cursor-30\ \(2\).png"), pointer;
+}
+.newsletter-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 85%;
+    height: fit-content;
+    padding: 30px;
+    border: 3px solid black;
+    box-shadow: 6px 4px 0 black;
+    border-radius: 15px;
+    margin-top: 70px;
+
+}
+.newsletter-container > h1{
+    font-family: "TitleFont", sans-serif;
+    font-size: 35px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.message-div{
+    width: fit-content;
+    height: fit-content;
+    padding: 20px;
+    padding-left: 30px;
+    padding-right: 70px;
+    border: 3px solid black;
+    box-shadow: 4px 3px 0 black;
+    margin-top: 0px;
+    border-radius: 20px;
+
+}
+.author-info{
+    display: flex;
+    flex-direction: row;
+    margin-left: 10px;
+    font-size: 15px;
+    font-family: "TextFont", sans-serif;
+    margin-top: 20px;
+}
+.author-info > span{
+    margin-left: 10px;
+    margin-top: 2px;
+}
+.author-info > h2{
+    font-size: 18px;
+}
+.message-container{
+    max-width: 650px;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 0px;
+    font-family: "TextFont", sans-serif;
+    font-size: 20px;
+}
+.message-container > h6{
+    font-weight: 200;
+    font-size: 10px;
+}
+.golden{
+    background-color: goldenrod;
+}
+@media screen and (max-width: 450px){
+    .header{
+        width: 80%;
+    }
+    .header > div{
+        flex-direction: column;
+    }
+    .heading-text{
+        font-size: 30px;
+        margin-top: 20px;
+    }
+    .arefson-img{
+        width: 300px;
+        margin-left: -15px;
+        margin-top: 20px;
+    }
+    .sub-heading-text{
+        font-size: 35px;
+    }
+    .back-icon-div{
+        margin-left: 30px;
+    }
+    .message-container{
+        width: 90%;
+    }
 }
